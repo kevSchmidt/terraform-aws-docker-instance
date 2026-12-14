@@ -13,7 +13,7 @@ provider "aws" {
 }
 
 module "docker_instance" {
-    source = "<kevschmidt>/docker-instance/aws"
+    source = "kevSchmidt/docker-instance/aws"
     key_name = "mykey"
 }
 ```
